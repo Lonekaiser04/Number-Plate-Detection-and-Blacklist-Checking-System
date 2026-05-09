@@ -11,7 +11,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 # Import Flask app
-from web_app.app import app
+from web_app import app
 
 # Set Tesseract path for Linux environment
 import pytesseract
