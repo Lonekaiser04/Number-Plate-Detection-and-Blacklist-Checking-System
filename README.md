@@ -350,11 +350,11 @@ pip install -r requirements.txt
 
 ---
 
-## 👨‍💻 Authors
+## 👨‍💻 Authors(Group Members)
 
-**Kaiser Mohiuddin**  
-**Nawazish Nabi** 
-**Abdul Momin**
+**Kaiser Mohiuddin(Group Leader)**  
+**Nawazish Nabi,** 
+**Abdul Momin,**
 **Auzair Yousf**     
 B.Tech Computer Science Engineering — 6th Semester  
 Minor Project — License Plate Recognition & Blacklist Check System
